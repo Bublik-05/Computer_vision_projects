@@ -1,0 +1,7 @@
+opencv-python>=4.10
+numpy>=1.26
+ultralytics>=8.4
+mediapipe>=0.10.14
+pyautogui>=0.9.54
+# Only needed for projects/depthai_detection
+depthai>=3.0

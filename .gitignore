@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# YOLO weights are downloaded automatically by Ultralytics
+*.pt
+*.onnx
+runs/
+
+# Output of the S hotkey
+/screenshots/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Sample images for tools/make_screenshots.py
+/samples/
